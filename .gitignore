@@ -1,0 +1,34 @@
+# Credentials and local configuration
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.sqlite*
+*.db
+*.log
+credentials*
+secrets*
+# Generated runtime files, data and model artifacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+outputs/
+uploads/
+results/
+cache/
+models/
+data/
+*.onnx
+*.pt
+*.safetensors
+*.parquet
+*.mp4
+*.avi
+*.zip
+*.tar*
+*.pbix
+.DS_Store
+.vscode/
